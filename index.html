@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Falling Sand Game</title>
+    <meta name="description" content="A relaxing cellular automata falling sand game built with Vanilla JavaScript.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="game-container">
+        <header>
+            <h1>Falling Sand</h1>
+            <p>Draw particles on the canvas and watch them fall!</p>
+        </header>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas"></canvas>
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <span class="control-label">Material:</span>
+                <button class="material-btn active" data-material="sand" style="--btn-color: #f1c40f;">Sand</button>
+                <button class="material-btn" data-material="wall" style="--btn-color: #7f8c8d;">Wall</button>
+                <button class="material-btn" data-material="erase" style="--btn-color: #34495e;">Erase</button>
+            </div>
+            
+            <div class="control-group">
+                <span class="control-label">Brush Size:</span>
+                <input type="range" id="brushSize" min="1" max="10" value="3">
+                <span id="brushSizeValue">3</span>
+            </div>
+
+            <button id="clearBtn" class="danger-btn">Clear Canvas</button>
+        </div>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
